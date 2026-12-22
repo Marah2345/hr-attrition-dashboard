@@ -26,11 +26,11 @@ An interactive Power BI dashboard analyzing employee attrition in an HR dataset 
 ## Tools
 Power BI, Power Query, Excel/CSV
 
-
+## Dataset
+IBM HR Analytics dataset ([Kaggle](https://www.kaggle.com/datasets/anshika2301/hr-analytics-dataset) — training/sample data, not real employee data).
 
 ## Files
 - `HR_Attrition_Dashboard.pbix`: Power BI report
 - `HR_Analytics.csv`: dataset
 - `dashboard.png`: screenshot
-## Dataset
-IBM HR Analytics dataset ([Kaggle](https://www.kaggle.com/datasets/anshika2301/hr-analytics-dataset) — training/sample data, not real employee data).
+
